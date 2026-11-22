@@ -29,7 +29,7 @@
 
 5th-semester BSc CSIT student at Samriddhi College, Tribhuvan University. I turn raw data into models, analysis, and decisions, and I contribute fixes to open source projects I do not own.
 
-- 100+ pull requests merged into repositories I do not own
+- 130+ pull requests merged into repositories I do not own
 - Executive Member, Samriddhi IT Club, leading sponsor outreach for SITC INIT 2026
 - Currently learning PyTorch and building Kaggle projects with it
 
@@ -51,7 +51,7 @@
 
 ## Open Source
 
-Recent merged work includes StreamKM++ in [selimfirat/pysad](https://github.com/selimfirat/pysad/pull/612) and the decimal fix in [galaxy-io/filament](https://github.com/galaxy-io/filament/pull/744).
+Recent merged work includes StreamKM++ in [selimfirat/pysad](https://github.com/selimfirat/pysad/pull/612), the ClickUp connector in [galaxy-io/filament](https://github.com/galaxy-io/filament/pull/777), and five requirements-file fixes in [wheelgap/wheelgap](https://github.com/wheelgap/wheelgap). The unbounded-decimal fix in [galaxy-io/filament](https://github.com/galaxy-io/filament/pull/744) is in review.
 
 <details>
 <summary><h2>My Favourite Tools</h2></summary>

@@ -1,0 +1,73 @@
+name: Update README cards
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # Runs once daily at midnight
+  workflow_dispatch:
+  push:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=github_dark&hide_border=true
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&theme=github_dark&hide_border=true
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate CricNepal pin
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=Dikshant-Neupane&repo=CricNepal&theme=github_dark&hide_border=true
+          path: profile/pin-cricnepal.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate House Price Prediction pin
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=Dikshant-Neupane&repo=House_price_prediction&theme=github_dark&hide_border=true
+          path: profile/pin-house-price-prediction.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate Election 2082 pin
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=Dikshant-Neupane&repo=Election-2082&theme=github_dark&hide_border=true
+          path: profile/pin-election-2082.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate Jana Sunuwaai pin
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=Dikshant-Neupane&repo=Jana_Sunuwaai&theme=github_dark&hide_border=true
+          path: profile/pin-jana-sunuwaai.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "Update README cards" || exit 0
+          git push

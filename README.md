@@ -36,17 +36,17 @@
 ## Featured Projects
 
 <a href="https://github.com/Dikshant-Neupane/CricNepal">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Dikshant-Neupane&repo=CricNepal&theme=github_dark&hide_border=true" alt="CricNepal" />
+  <img align="center" src="./profile/pin-cricnepal.svg" alt="CricNepal" />
 </a>
 <a href="https://github.com/Dikshant-Neupane/House_price_prediction">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Dikshant-Neupane&repo=House_price_prediction&theme=github_dark&hide_border=true" alt="House Price Prediction" />
+  <img align="center" src="./profile/pin-house-price-prediction.svg" alt="House Price Prediction" />
 </a>
 
 <a href="https://github.com/Dikshant-Neupane/Election-2082">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Dikshant-Neupane&repo=Election-2082&theme=github_dark&hide_border=true" alt="Election 2082" />
+  <img align="center" src="./profile/pin-election-2082.svg" alt="Election 2082" />
 </a>
 <a href="https://github.com/Dikshant-Neupane/Jana_Sunuwaai">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Dikshant-Neupane&repo=Jana_Sunuwaai&theme=github_dark&hide_border=true" alt="Jana Sunuwaai" />
+  <img align="center" src="./profile/pin-jana-sunuwaai.svg" alt="Jana Sunuwaai" />
 </a>
 
 ## Open Source
@@ -63,12 +63,12 @@ Python · Pandas · NumPy · scikit-learn · SciPy · SQL · PyTorch · Git · V
 ## GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Dikshant-Neupane&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dikshant-Neupane&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+  <img height="170" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="170" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dikshant-Neupane&theme=github-dark&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=Dikshant-Neupane&theme=github-dark&hide_border=true" alt="GitHub streak" />
 </p>
 
 ## Support

@@ -29,29 +29,23 @@
 
 5th-semester BSc CSIT student at Samriddhi College, Tribhuvan University. I turn raw data into models, analysis, and decisions, and I contribute fixes to open source projects I do not own.
 
-- 130+ pull requests merged into repositories I do not own
+- 140+ pull requests merged into repositories I do not own
 - Executive Member, Samriddhi IT Club, leading sponsor outreach for SITC INIT 2026
 - Currently learning PyTorch and building Kaggle projects with it
 
 ## Featured Projects
 
-<a href="https://github.com/Dikshant-Neupane/CricNepal">
-  <img align="center" src="./profile/pin-cricnepal.svg" alt="CricNepal" />
-</a>
-<a href="https://github.com/Dikshant-Neupane/House_price_prediction">
-  <img align="center" src="./profile/pin-house-price-prediction.svg" alt="House Price Prediction" />
-</a>
-
-<a href="https://github.com/Dikshant-Neupane/Election-2082">
-  <img align="center" src="./profile/pin-election-2082.svg" alt="Election 2082" />
-</a>
-<a href="https://github.com/Dikshant-Neupane/Jana_Sunuwaai">
-  <img align="center" src="./profile/pin-jana-sunuwaai.svg" alt="Jana Sunuwaai" />
-</a>
+- **Nepal Constitution RAG** — hybrid BM25 + embeddings + cross-encoder reranker over the Constitution of Nepal, cited extractive answers with abstention. [Live](https://nepal-constitution-rag.vercel.app) · [Repo](https://github.com/Dikshant-Neupane/nepal-constitution-rag)
+- **Ashar** — monsoon wet-spell onset probability for 52 districts, walk-forward backtest, abstains where skill is weak. Backtest demo, not live advice. [Live](https://ashar-three.vercel.app)
+- **Nepalish Keyboard** — Roman Nepali to Devanagari transliteration in the browser, top-1 44.0% / top-5 71.7% on a seeded n=300 test. [Live](https://nepalish-keyboard.vercel.app)
+- **CricNepal** — Nepal cricket API. [Repo](https://github.com/Dikshant-Neupane/CricNepal)
+- **Chat twin** — TF-IDF retrieval twin of this profile, no LLM, nothing leaves the device. [Live](https://dikshant-twin.vercel.app)
+- **pr-ready-checker** — checks whether a public pull request is ready for maintainer review. [Repo](https://github.com/Dikshant-Neupane/pr-ready-checker)
+- **Jana Sunuwaai** — pothole reporting, hackathon build. [Repo](https://github.com/Dikshant-Neupane/Jana_Sunuwaai)
 
 ## Open Source
 
-Recent merged work includes StreamKM++ in [selimfirat/pysad](https://github.com/selimfirat/pysad/pull/612), the ClickUp connector in [galaxy-io/filament](https://github.com/galaxy-io/filament/pull/777), and five requirements-file fixes in [wheelgap/wheelgap](https://github.com/wheelgap/wheelgap). The unbounded-decimal fix in [galaxy-io/filament](https://github.com/galaxy-io/filament/pull/744) is in review.
+Recent merged work includes StreamKM++ in [selimfirat/pysad](https://github.com/selimfirat/pysad/pull/612) (shipped in v0.9.0), the ClickUp connector and unbounded-decimal fix in [galaxy-io/filament](https://github.com/galaxy-io/filament/pull/777), merged fixes in [brekkylab/backlot](https://github.com/brekkylab/backlot/pull/2082), and five requirements-file fixes in [wheelgap/wheelgap](https://github.com/wheelgap/wheelgap).
 
 <details>
 <summary><h2>My Favourite Tools</h2></summary>

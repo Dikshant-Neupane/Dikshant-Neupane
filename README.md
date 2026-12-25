@@ -36,8 +36,8 @@
 ## Featured Projects
 
 - **Nepal Constitution RAG** — hybrid BM25 + embeddings + cross-encoder reranker over the Constitution of Nepal, cited extractive answers with abstention. [Live](https://nepal-constitution-rag.vercel.app) · [Repo](https://github.com/Dikshant-Neupane/nepal-constitution-rag)
-- **Ashar** — monsoon wet-spell onset probability for 52 districts, walk-forward backtest, abstains where skill is weak. Backtest demo, not live advice. [Live](https://ashar-three.vercel.app)
-- **Nepalish Keyboard** — Roman Nepali to Devanagari transliteration in the browser, top-1 44.0% / top-5 71.7% on a seeded n=300 test. [Live](https://nepalish-keyboard.vercel.app)
+- **Ashar** — monsoon wet-spell onset probability for 52 districts, walk-forward backtest, abstains where skill is weak. Backtest demo, not live advice. [Live](https://ashar-three.vercel.app) · [Repo](https://github.com/Dikshant-Neupane/Ashar)
+- **Nepalish Keyboard** — Roman Nepali to Devanagari transliteration in the browser, top-1 44.0% / top-5 71.7% on a seeded n=300 test. [Live](https://nepalish-keyboard.vercel.app) · [Repo](https://github.com/Dikshant-Neupane/nepalish-keyboard)
 - **CricNepal** — Nepal cricket API. [Repo](https://github.com/Dikshant-Neupane/CricNepal)
 - **Chat twin** — TF-IDF retrieval twin of this profile, no LLM, nothing leaves the device. [Live](https://dikshant-twin.vercel.app)
 - **pr-ready-checker** — checks whether a public pull request is ready for maintainer review. [Repo](https://github.com/Dikshant-Neupane/pr-ready-checker)
